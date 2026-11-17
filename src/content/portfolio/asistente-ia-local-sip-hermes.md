@@ -85,7 +85,7 @@ Cada barrera se dio por buena solo si lo que se intentaba era técnicamente impo
 | Índice de mi archivo | Unos 18.000 documentos buscables por texto, en 385 MB |
 | PDF escaneados | 487 pasados por reconocimiento de texto en 80 minutos, de noche |
 | Nombres para archivos nuevos | 89 % aceptados sin editar en lotes reales (el objetivo era un 80 %) |
-| Integridad de los archivos | La revisión nocturna de 472.844 archivos marcó 3.410 como dañados |
+| Integridad de los archivos | 77 archivos dañados la primera noche; tras cerca de una semana de revisiones nocturnas, 3.410 de 472.844 |
 | Velocidad del modelo grande en la gráfica de 24 GB | De 54–67 a 77 tokens por segundo tras cambiar de servidor de modelos |
 
 ## Lo que salió mal
