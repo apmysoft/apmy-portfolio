@@ -62,8 +62,8 @@ La web nueva está publicada con dominio propio y HTTPS, y el contenido está mi
 
 - [x] R-30 Ancho útil compartido con la cabecera
   Textos, imágenes, índices y créditos usan el mismo ancho que la navegación en todas las páginas interiores.
-- [ ] R-27 Quitar de la web publicada los recursos sin uso
-  Inventariar lo que no se referencia en ninguna página y retirarlo, sin romper recursos ni las URLs antiguas que se mantienen a propósito.
+- [x] R-27 Quitar de la web publicada los recursos sin uso
+  Inventario de los 392 archivos públicos, fuentes, CSS y código: solo sobraban tres fotos del recorrido retiradas en octubre (4,3 MB). Se quitaron; los originales siguen guardados y los medios de URLs antiguas se mantienen.
 - [ ] R-28 Medir con PageSpeed y corregir, sobre todo las imágenes
   Línea base en móvil y escritorio de las páginas clave, correcciones concretas y nueva medición para comparar.
 - [ ] R-29 Valorar el paso de las imágenes editoriales a WebP
