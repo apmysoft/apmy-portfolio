@@ -1,6 +1,8 @@
 import { readFile } from 'node:fs/promises';
 import { resolve, sep } from 'node:path';
 import sharp from 'sharp';
+import sizes from '../data/image-sizes.json' with { type: 'json' };
+import { proseSizes, variantPath } from './image-sizes.mjs';
 
 /** Reserve each local image's space without altering the author's source or pixels. */
 export default function localImages() {
@@ -22,6 +24,13 @@ export default function localImages() {
             // The first image is usually the largest paint of an entry: fetch it first.
             if (index === 0) node.properties.fetchPriority = 'high';
             node.properties.decoding = 'async';
+            // Smaller copies listed by scripts/generar-tamanos.mjs: an image not in
+            // the manifest keeps working, it just has no srcset.
+            const variants = sizes[decodeURIComponent(node.properties.src)]?.widths ?? [];
+            if (variants.length) {
+                node.properties.srcSet = [...variants.map(w => `${variantPath(node.properties.src, w)} ${w}w`), `${node.properties.src} ${metadata.width}w`].join(', ');
+                node.properties.sizes = proseSizes;
+            }
         }));
         // Dense screenshots remain readable on narrow screens through their original.
         function linkScreenshots(node) {

@@ -11,7 +11,9 @@
     "check": "astro check",
     "preview": "astro preview",
     "astro": "astro",
-    "verify:artifact": "node scripts/verify-public-artifact.mjs"
+    "verify:artifact": "node scripts/verify-public-artifact.mjs",
+    "images:sizes": "node scripts/generar-tamanos.mjs",
+    "images:check": "node scripts/generar-tamanos.mjs --comprobar"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.6",
