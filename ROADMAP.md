@@ -51,8 +51,8 @@ La web nueva está publicada con dominio propio y HTTPS, y el contenido está mi
   Textos, imágenes, índices y créditos usan el mismo ancho que la navegación en todas las páginas interiores.
 - [x] R-27 Quitar de la web publicada los recursos sin uso
   Inventario de los 392 archivos públicos, fuentes, CSS y código: solo sobraban tres fotos del recorrido retiradas en octubre (4,3 MB). Se quitaron; los originales siguen guardados y los medios de URLs antiguas se mantienen.
-- [ ] R-28 Medir con PageSpeed y corregir, sobre todo las imágenes
-  Línea base hecha: 100 en todas las categorías en móvil y escritorio. Corregidos el CSS que bloqueaba el pintado y la prioridad de la imagen principal; falta medir de nuevo tras publicar.
+- [x] R-28 Medir con PageSpeed y corregir, sobre todo las imágenes
+  Medido con Lighthouse en local (PageSpeed no admite consultas anónimas): 100 en todo antes y después. La imagen principal carga antes en casi todas las páginas y la silla pesa casi la mitad.
 - [x] R-29 Valorar el paso de las imágenes editoriales a WebP
   58 imágenes pasadas a WebP, de 14,1 a 4,8 MB: fotos a calidad 90 para no perder la veta y capturas sin pérdida de legibilidad. Las URLs antiguas sirven el WebP; los originales siguen guardados.
 - [x] R-26 Decidir dónde alojar los archivos históricos
