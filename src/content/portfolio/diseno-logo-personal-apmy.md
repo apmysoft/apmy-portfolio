@@ -19,6 +19,6 @@ Para crear el logo de APMY combiné una fotografía de Wood Teardrop con la imag
 
 Es el logo que encabeza la web actual de apmy.es.
 
-![Composición en blanco y negro con una fotografía de Wood Teardrop sobre un escudo.](/images/diseno-logo-personal-apmy/APMY-LOGO.png)
+![Composición en blanco y negro con una fotografía de Wood Teardrop sobre un escudo.](/images/diseno-logo-personal-apmy/APMY-LOGO.webp)
 
 *La composición que hice para el logo de APMY.*

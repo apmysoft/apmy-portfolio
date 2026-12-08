@@ -22,6 +22,6 @@ Esta fase precedía a la [demolición de la cocina](/demolicion-cocina/), que re
 
 [Ver el desmontaje de la cocina](https://www.youtube.com/watch?v=xSzIhLlLaCo).
 
-![Cocina durante la retirada de su mobiliario.](/images/desmantelamiento-cocina/desmantelamiento-cocina.jpg)
+![Cocina durante la retirada de su mobiliario.](/images/desmantelamiento-cocina/desmantelamiento-cocina.webp)
 
 *El desmontaje de la cocina anterior.*

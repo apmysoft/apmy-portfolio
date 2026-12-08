@@ -54,13 +54,13 @@ En agosto de 2016 hice un balance del periodo entre el 27 de julio de 2015 y el 
 
 La captura del resumen anual recoge 29.764 visualizaciones, 119.653 minutos vistos y una duración media de reproducción de 4:01. El canal no estaba monetizado. Esas cifras correspondían al periodo del balance.
 
-![Resumen de estadísticas de CBG Agents del 27 de julio de 2015 al 27 de julio de 2016: 29.764 visualizaciones y 119.653 minutos vistos.](/images/mi-canal-youtube/Co9THFLWAAAn2b4.jpg)
+![Resumen de estadísticas de CBG Agents del 27 de julio de 2015 al 27 de julio de 2016: 29.764 visualizaciones y 119.653 minutos vistos.](/images/mi-canal-youtube/Co9THFLWAAAn2b4.webp)
 
 *Resumen anual conservado del balance de 2016. La tarjeta de suscriptores muestra 562; el encabezado indica 440 vídeos. Son los contadores visibles en aquella captura.*
 
 La serie diaria mostraba una subida irregular, con picos y jornadas más bajas. Habíamos acumulado mucho trabajo, pero el crecimiento no seguía un ritmo constante. Tampoco habíamos conseguido un vídeo que concentrara una gran cantidad de visitas.
 
-![Gráfico diario de visualizaciones de CBG Agents entre julio de 2015 y julio de 2016, con oscilaciones y picos mayores hacia el final del periodo.](/images/mi-canal-youtube/Co9THFQWEAAk0XN.jpg)
+![Gráfico diario de visualizaciones de CBG Agents entre julio de 2015 y julio de 2016, con oscilaciones y picos mayores hacia el final del periodo.](/images/mi-canal-youtube/Co9THFQWEAAk0XN.webp)
 
 *Evolución diaria durante el primer año. El gráfico muestra el recorrido, sin identificar qué produjo cada pico.*
 

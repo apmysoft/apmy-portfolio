@@ -40,7 +40,7 @@ Presentamos esas paredes en la habitación y las apuntalamos antes de tomar las 
 
 Antes de cerrar el conjunto, colocamos rastreles, material acústico y tablones sobre los tabiques existentes. En el perímetro donde apoyarían las nuevas paredes pusimos bandas acústicas para reducir la transmisión de vibraciones en los puntos de contacto. Después unimos las paredes nuevas a las existentes.
 
-![Pared de tablones de pino presentada dentro de la habitación, con listones de apoyo y el suelo de moqueta visible.](/images/cabina-de-grabacion/DSC_0054-1024x577.jpg)
+![Pared de tablones de pino presentada dentro de la habitación, con listones de apoyo y el suelo de moqueta visible.](/images/cabina-de-grabacion/DSC_0054-1024x577.webp)
 
 *El montaje se ajustó a la habitación y a los tabiques que ya había.*
 
@@ -48,7 +48,7 @@ Antes de cerrar el conjunto, colocamos rastreles, material acústico y tablones 
 
 La cabina quedó construida y se utilizó en la grabación del disco *Lorca Pop*, de la Billy Boom Band. El objetivo era reducir el eco dentro del espacio de grabación. El sonido seguía saliendo al exterior, así que la intervención no resolvía las molestias que podía causar a los vecinos.
 
-![Vista de la cabina desde la puerta abierta, con tablones separados por franjas de material oscuro y una guitarra en el interior.](/images/cabina-de-grabacion/IMG-20180131-WA0010.jpg)
+![Vista de la cabina desde la puerta abierta, con tablones separados por franjas de material oscuro y una guitarra en el interior.](/images/cabina-de-grabacion/IMG-20180131-WA0010.webp)
 
 *La cabina construida: el material entre los tablones queda visible desde el interior.*
 

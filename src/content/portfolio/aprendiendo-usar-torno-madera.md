@@ -21,6 +21,6 @@ El vídeo recoge una operación concreta del taller. Forma parte del proceso que
 
 [Ver la prueba con el torno](https://www.youtube.com/watch?v=00O2T7XZcNk).
 
-![Trabajo con un bloque de madera en un torno.](/images/aprendiendo-usar-torno-madera/torno-de-madera.jpg)
+![Trabajo con un bloque de madera en un torno.](/images/aprendiendo-usar-torno-madera/torno-de-madera.webp)
 
 *La primera prueba con el torno.*

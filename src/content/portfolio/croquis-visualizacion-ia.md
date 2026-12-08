@@ -37,7 +37,7 @@ La imagen generada representó la madera, el acabado del resto de la fachada, la
 
 Ese era el uso que me interesaba explorar: disponer de una imagen para conversar sobre una idea y plantear alternativas en una fase preliminar. El tiempo de este ejercicio describe esa generación concreta; no mide el trabajo necesario para definir un proyecto.
 
-![Imagen generada con IA de una fachada a dos aguas, con tres zonas de madera vertical y acabado gris.](/images/croquis-visualizacion-ia/visualizacion-ia-resultado.jpeg)
+![Imagen generada con IA de una fachada a dos aguas, con tres zonas de madera vertical y acabado gris.](/images/croquis-visualizacion-ia/visualizacion-ia-resultado.webp)
 
 *Visualización generada con IA a partir del croquis. No es una fotografía ni un modelo técnico.*
 

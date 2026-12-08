@@ -26,7 +26,7 @@ Dediqué aproximadamente una semana a investigar las formas y los mecanismos de 
 
 Tomé como referencia la silla de Ikea que tenía en casa y fotografías que encontré en internet. Dibujé el plano a escala real en papel para poder sacar después las plantillas del respaldo, las patas y los reposabrazos. También preparé un modelo aproximado en Inventor para ver el conjunto.
 
-![Modelo digital de la silla, con respaldo alto, reposabrazos y patas rectas alrededor de un eje central.](/images/silla-de-oficina/Silla-3D.png)
+![Modelo digital de la silla, con respaldo alto, reposabrazos y patas rectas alrededor de un eje central.](/images/silla-de-oficina/Silla-3D.webp)
 
 *La propuesta inicial tenía patas rectas. Esa parte del diseño cambió durante la fabricación.*
 
@@ -46,7 +46,7 @@ Fabricamos un molde con listones que servían como puntos de apoyo. Durante el e
 
 Repetimos el trabajo de preparación y curvado para otras piezas. En el asiento colocamos mal el molde; se desplazó al llevarlo a la prensa y la madera se astilló por un lado. Pudimos reparar esa zona y continuar.
 
-![Capas de madera curvadas entre apoyos de un molde, bajo la prensa del taller.](/images/silla-de-oficina/prensa.jpg)
+![Capas de madera curvadas entre apoyos de un molde, bajo la prensa del taller.](/images/silla-de-oficina/prensa.webp)
 
 *El curvado se hacía durante el encolado, manteniendo las capas apoyadas contra el molde.*
 
@@ -60,7 +60,7 @@ Al llegar a la unión de las patas descubrimos que no había espacio suficiente 
 
 La unión elegida era una cola de milano: un encaje con forma ensanchada que exige precisión entre las dos piezas. Me preocupaba conseguirla porque los ensambles que había hecho hasta entonces no habían sido demasiado precisos. Preparé las plantillas en la máquina de control numérico para que fueran iguales.
 
-![Base de cinco patas curvas unidas a una pieza pentagonal, durante el mecanizado del hueco central con un taladro de columna.](/images/silla-de-oficina/patas-silla-2.jpg)
+![Base de cinco patas curvas unidas a una pieza pentagonal, durante el mecanizado del hueco central con un taladro de columna.](/images/silla-de-oficina/patas-silla-2.webp)
 
 *La pieza pentagonal añadió el espacio que faltaba para unir las patas alrededor del eje.*
 
@@ -68,7 +68,7 @@ La unión elegida era una cola de milano: un encaje con forma ensanchada que exi
 
 El resultado fue una silla con respaldo, asiento, reposabrazos y base de madera, con ruedas reutilizadas. Había pasado del modelo inicial a piezas curvadas y a una base que exigió una solución adicional para poder ensamblarse. En junio de 2017 todavía me quedaba lijarla, aplicar aceite protector y colocar acolchado en el asiento, el apoyo lumbar y los reposabrazos.
 
-![Silla de madera ensamblada, con respaldo alto, reposabrazos recortados y cinco patas curvas con ruedas, todavía sin acolchado.](/images/silla-de-oficina/silla-de-oficina-de-madera.jpg)
+![Silla de madera ensamblada, con respaldo alto, reposabrazos recortados y cinco patas curvas con ruedas, todavía sin acolchado.](/images/silla-de-oficina/silla-de-oficina-de-madera.webp)
 
 *El estado que documenté al publicar el proceso: ensamblada, con los acabados y el acolchado pendientes.*
 

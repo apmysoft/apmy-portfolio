@@ -22,6 +22,6 @@ El registro incluye el trabajo sobre los tabiques de ladrillo con radial, maceta
 
 [Ver la demolición de la cocina](https://www.youtube.com/watch?v=-5J-7bqUWZQ).
 
-![Cocina durante la demolición de sus paredes y revestimientos.](/images/demolicion-cocina/demolicion-cocin.jpg)
+![Cocina durante la demolición de sus paredes y revestimientos.](/images/demolicion-cocina/demolicion-cocin.webp)
 
 *Una fase de la demolición de la cocina.*

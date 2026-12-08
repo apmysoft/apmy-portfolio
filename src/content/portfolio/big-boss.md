@@ -34,7 +34,7 @@ Busqué una imagen de Big Boss y tracé sus líneas en AutoCAD. Exporté el dibu
 
 También pinté un patrón geométrico que fui diseñando sobre la marcha. El dibujo mecanizado y las zonas pintadas compartían la superficie del tablero. El acabado de la tapa fue un barniz transparente.
 
-![Tablero con el contorno de Big Boss mecanizado y un patrón de zonas blancas sobre el DM.](/images/big-boss/mesa-big-boss.jpg)
+![Tablero con el contorno de Big Boss mecanizado y un patrón de zonas blancas sobre el DM.](/images/big-boss/mesa-big-boss.webp)
 
 *El diseño lineal mecanizado sobre el patrón geométrico de la tapa.*
 
@@ -42,7 +42,7 @@ También pinté un patrón geométrico que fui diseñando sobre la marcha. El di
 
 La mesa quedó construida con las dos cajas laterales y la tapa decorada. Al terminar, el material elegido era lo que cambiaría: estimaba que cada caja vacía pesaba unos cinco kilos. Para un mueble pensado para usar en la cama, habría elegido un tablero más fino para reducir el peso.
 
-![Mesa con dos cajas blancas como apoyos y un portátil colocado sobre el tablero superior, en el taller.](/images/big-boss/mueble-auxiliar-big-boss.jpg)
+![Mesa con dos cajas blancas como apoyos y un portátil colocado sobre el tablero superior, en el taller.](/images/big-boss/mueble-auxiliar-big-boss.webp)
 
 *El conjunto construido. Las cajas servían como apoyos y como almacenaje.*
 

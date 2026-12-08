@@ -25,13 +25,13 @@ Quería tener en una misma herramienta la ficha del reloj, su uso, las compras y
 
 La primera versión reunía inventario y lista de deseos, un calendario para registrar las puestas, estadísticas y una bitácora de mantenimiento. La ficha conservaba marca, modelo, movimiento, fotografía, fechas y precios. Registrar las puestas permitía relacionar lo que había comprado con lo que realmente llevaba en la muñeca.
 
-![Inventario de Caliber Guard con fotografías de relojes y filtros de estado.](/images/caliber-guard/hdr-1-01.jpeg)
+![Inventario de Caliber Guard con fotografías de relojes y filtros de estado.](/images/caliber-guard/hdr-1-01.webp)
 
 *Inventario mostrado al presentar la app en marzo de 2026.*
 
 También incorporé un registro de precisión, con mediciones y gráficos de desviación. Esa información, igual que los servicios y las reparaciones, pertenecía a cada pieza y podía consultarse junto a sus otros datos.
 
-![Pantalla de un reloj con registros de precisión y un gráfico de desviaciones.](/images/caliber-guard/hdr-1-03.jpeg)
+![Pantalla de un reloj con registros de precisión y un gráfico de desviaciones.](/images/caliber-guard/hdr-1-03.webp)
 
 *El registro de precisión asociado a una pieza de la colección.*
 
@@ -67,7 +67,7 @@ Una petición sobre seguimiento de envíos me llevó a pensar en una etapa entre
 
 Para los nuevos atributos separé el alta básica de la ficha ampliada. Quería que añadir un reloj siguiera siendo rápido y que los detalles técnicos y de adquisición pudieran completarse después. En la actualización de abril mostré esa ficha con sus distintos grupos de campos.
 
-![Tres vistas de la ficha de un reloj con datos básicos, especificaciones técnicas y detalles de adquisición.](/images/caliber-guard/hdr-35-09.jpeg)
+![Tres vistas de la ficha de un reloj con datos básicos, especificaciones técnicas y detalles de adquisición.](/images/caliber-guard/hdr-35-09.webp)
 
 *Ficha ampliada presentada en abril: el alta básica podía completarse con más información.*
 
@@ -85,7 +85,7 @@ Yo había empezado con una hoja de cálculo. Otras personas también llegaban co
 
 Al principio la aplicación exportaba CSV para trabajar con los datos fuera, y utilizaba JSON para la copia y restauración del inventario. La entrada de datos desde hojas de cálculo fue una ampliación posterior. En abril anuncié la importación CSV y pedí pruebas: yo había comprobado pocos casos.
 
-![Pantalla de importación CSV con los campos esperados y un botón para seleccionar archivo.](/images/caliber-guard/hdr-35-12.jpeg)
+![Pantalla de importación CSV con los campos esperados y un botón para seleccionar archivo.](/images/caliber-guard/hdr-35-12.webp)
 
 *La importación mostraba el formato esperado para incorporar datos de una hoja de cálculo.*
 
@@ -101,7 +101,7 @@ El calendario de uso tenía un fallo concreto. Después de elegir los relojes de
 
 En la revisión de mayo añadí una confirmación visible y corregí ese comportamiento. Registrar una puesta tenía que terminar con una acción clara y con el cambio reflejado en el calendario.
 
-![Selección de relojes para una puesta del día, con un botón Listo al pie del diálogo.](/images/caliber-guard/hdr-56-16.jpeg)
+![Selección de relojes para una puesta del día, con un botón Listo al pie del diálogo.](/images/caliber-guard/hdr-56-16.webp)
 
 *La confirmación incorporada en mayo al registrar las puestas.*
 
@@ -113,7 +113,7 @@ Las fotografías generaron otra petición: ver la imagen completa, en vez de que
 
 También incorporé contadores en los filtros de inventario y un ajuste para difuminar los importes económicos en pantalla. Este último servía para consultar o mostrar la colección sin dejar sus precios a la vista.
 
-![Inventario de relojes con sus precios difuminados en pantalla.](/images/caliber-guard/hdr-56-17.jpeg)
+![Inventario de relojes con sus precios difuminados en pantalla.](/images/caliber-guard/hdr-56-17.webp)
 
 *El filtro permitía difuminar los precios al mostrar la colección.*
 
@@ -129,7 +129,7 @@ La información seguía dentro de la app. El problema aparecía si alguien confi
 
 Ese mismo día anuncié la versión 1.2.5 con la corrección. Pedí a quienes pudieran probarla que generaran una copia y comprobaran su contenido: además de las imágenes, tenía que incluir el archivo `data.json`. Compartí una captura para mostrar qué debía contener.
 
-![Contenido de un archivo ZIP de backup con fotografías y un archivo data.json.](/images/caliber-guard/hdr-59-18.png)
+![Contenido de un archivo ZIP de backup con fotografías y un archivo data.json.](/images/caliber-guard/hdr-59-18.webp)
 
 *La captura compartida el 11 de mayo para comprobar que una copia contenía datos y fotografías.*
 
@@ -143,11 +143,11 @@ Era un encuentro entre dos partes del producto: el acceso a una colección guard
 
 La misma actualización incorporó gráficos de entradas y salidas de relojes, por mes y por año, tanto en cantidad como en importes. También añadí un informe PDF. El apartado económico fue creciendo con preguntas que iban más allá de mi forma inicial de usar la colección.
 
-![Gráficos de entradas y salidas de relojes, por cantidad y por valor económico.](/images/caliber-guard/hdr-60-19.jpeg)
+![Gráficos de entradas y salidas de relojes, por cantidad y por valor económico.](/images/caliber-guard/hdr-60-19.webp)
 
 *Gráficos incorporados en la actualización anunciada el 24 de mayo.*
 
-![Informe de compras y ventas con resumen de unidades e importes y una tabla de relojes comprados.](/images/caliber-guard/hdr-60-21.jpeg)
+![Informe de compras y ventas con resumen de unidades e importes y una tabla de relojes comprados.](/images/caliber-guard/hdr-60-21.webp)
 
 *Salida de informe PDF mostrada en mayo; los importes corresponden al ejemplo de la captura.*
 

@@ -22,7 +22,7 @@ Bibliowave es un conjunto de estanterías y una mesa para la biblioteca del Cent
 
 En la primera visita conocí a la dirección, tomé medidas y observé cómo estaba organizada la biblioteca. Había estanterías de distintos tipos, llenas de libros y materiales, y el espacio estaba saturado. Planteamos sustituirlas por muebles continuos.
 
-![Biblioteca antes de la intervención, con estanterías de distintos tipos llenas de libros y mesas en el centro de la sala.](/images/bibliowave/DSC_0270.jpg)
+![Biblioteca antes de la intervención, con estanterías de distintos tipos llenas de libros y mesas en el centro de la sala.](/images/bibliowave/DSC_0270.webp)
 
 *El espacio que encontré en la primera visita, antes de diseñar el nuevo mobiliario.*
 
@@ -38,7 +38,7 @@ Entre marzo y junio preparé el despiece, la distribución de las piezas para ap
 
 Durante las prácticas llegaron nuevas peticiones. El centro necesitaba que una de las estanterías incorporase un mueble con puertas, así que volví a modificarla. También pidió una mesa de escritorio para la bibliotecaria. Esa pieza la diseñé yo, buscando que encajara con las formas de las estanterías.
 
-![Mesa de madera con un frente de perfiles ondulados, situada junto a las estanterías de la biblioteca.](/images/bibliowave/DSC_0440.jpg)
+![Mesa de madera con un frente de perfiles ondulados, situada junto a las estanterías de la biblioteca.](/images/bibliowave/DSC_0440.webp)
 
 *La mesa añadida al encargo durante las prácticas, con un diseño propio que retomaba las curvas del conjunto.*
 
@@ -48,7 +48,7 @@ Las estanterías, sin contar la mesa, sumaban más de cien piezas distintas entr
 
 La fabricación la realizó Carpintería Luís Ortiz. Cuando terminé las prácticas empecé a trabajar en otro lugar y no estuve presente en esa fase. De esa fase conservo fotografías del premontaje.
 
-![Baldas largas con bordes ondulados apiladas en el suelo de la biblioteca y piezas de apoyo agrupadas junto a las ventanas.](/images/bibliowave/DSC_0432.jpg)
+![Baldas largas con bordes ondulados apiladas en el suelo de la biblioteca y piezas de apoyo agrupadas junto a las ventanas.](/images/bibliowave/DSC_0432.webp)
 
 *Las piezas en la biblioteca, antes de completar el montaje.*
 
@@ -64,7 +64,7 @@ Barnizar en la biblioteca añadió trabajo a la instalación. Hacerlo en la empr
 
 El resultado fueron tres estanterías continuas y una mesa, con perfiles que repetían la forma de una ola. El centro quedó satisfecho y yo también. Había participado desde las primeras medidas hasta la instalación, con cambios de diseño durante las prácticas y una fabricación realizada por la carpintería.
 
-![Estantería montada con baldas de borde ondulado y apoyos verticales distribuidos a distintas distancias.](/images/bibliowave/DSC_0447.jpg)
+![Estantería montada con baldas de borde ondulado y apoyos verticales distribuidos a distintas distancias.](/images/bibliowave/DSC_0447.webp)
 
 *Las curvas de las baldas y los apoyos se leen como un conjunto al recorrer la estantería.*
 

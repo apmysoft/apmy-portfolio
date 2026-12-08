@@ -24,7 +24,7 @@ El piso tiene unos 90 m² útiles y está en una planta intermedia de un edifici
 
 Elegimos una VMC de doble flujo. Una red introduce aire del exterior y otra extrae el de la vivienda. En el recuperador ambos flujos intercambian calor sin mezclarse. La máquina quedó sobre el techo del aseo y los conductos recorrieron la casa por el espacio de los falsos techos.
 
-![Conductos de ventilación sobre el pasillo, con las paredes y el techo todavía en obras.](/images/vmc/2019-07-11-DSC_0755.jpg)
+![Conductos de ventilación sobre el pasillo, con las paredes y el techo todavía en obras.](/images/vmc/2019-07-11-DSC_0755.webp)
 
 *La red de ventilación antes de quedar oculta sobre el falso techo.*
 
@@ -38,7 +38,7 @@ Antes de entrar a vivir tuvimos que corregir la posición de la máquina. La hab
 
 Consultamos al fabricante y reclamamos la recolocación. En octubre de 2019 volvieron, cambiaron la posición y probaron la máquina. El techo del aseo quedó con un tramo registrable para acceder al equipo y a los filtros. Cuando nos mudamos en marzo de 2020, esa corrección ya estaba hecha.
 
-![Recuperador de ventilación y conductos instalados bajo el forjado del aseo.](/images/vmc/2019-07-11-DSC_0757.jpg)
+![Recuperador de ventilación y conductos instalados bajo el forjado del aseo.](/images/vmc/2019-07-11-DSC_0757.webp)
 
 *La instalación inicial, antes de corregir la posición para acceder a los filtros.*
 
@@ -78,7 +78,7 @@ Aquella comparación me daba una referencia, pero no tenía un periodo anterior 
 
 En las respuestas del hilo apareció otra parte de la cuenta que había dejado fuera: la electricidad de la ventilación. Consulté un dato del [manual del equipo](https://statics.solerpalau.com/media/import/documentation/Ins_ORKA_HR_D150_es.pdf) e hice una estimación con nuestras horas de uso. No había medido el consumo de la máquina por separado. Reducir gas y gastar electricidad eran dos partes del mismo balance.
 
-![Aislante reflectivo, conductos y perfiles sobre el pasillo durante la reforma.](/images/vmc/2019-09-17-DSC_0934.jpg)
+![Aislante reflectivo, conductos y perfiles sobre el pasillo durante la reforma.](/images/vmc/2019-09-17-DSC_0934.webp)
 
 *Ventanas, aislamiento y ventilación cambiaron en la misma obra. Las cuentas posteriores describían el conjunto.*
 

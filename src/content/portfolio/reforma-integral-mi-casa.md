@@ -65,13 +65,13 @@ Antes de construir había que sacar lo que había. Intenté desmontar el gran mu
 
 En la cocina retiramos muebles, revestimientos y los tabiques que permitía la nueva distribución. Me ayudaron mi pareja y un amigo. En el baño hubo que sacar la bañera y levantar parte del terrazo. Quitar papel pintado, cargar escombro y limpiar ocupó muchas más jornadas de las que sugería el plano.
 
-![Bañera retirada y apoyada de canto entre restos de demolición.](/images/reforma-integral-mi-casa/2019-06-25-DSC_0744.jpg)
+![Bañera retirada y apoyada de canto entre restos de demolición.](/images/reforma-integral-mi-casa/2019-06-25-DSC_0744.webp)
 
 *La bañera fuera de su posición original durante el vaciado del baño.*
 
 La casa era a la vez obra y almacén. Cuando llegaron las placas de los techos comprobé cómo encajaban en el ascensor, y seis amigos me ayudaron a subirlas con los perfiles. Después había que seguir trabajando alrededor de los materiales y moverlos para liberar cada estancia.
 
-![Placas de yeso apiladas en el salón aún en obras.](/images/reforma-integral-mi-casa/2019-07-11-DSC_0753.jpg)
+![Placas de yeso apiladas en el salón aún en obras.](/images/reforma-integral-mi-casa/2019-07-11-DSC_0753.webp)
 
 *Los materiales del techo ocuparon el salón mientras continuaban otros trabajos.*
 
@@ -97,11 +97,11 @@ Antes hicimos una cata, una abertura para comprobar la cámara. Los huecos bajo 
 
 Una empresa realizó el trabajo con una máquina portátil y una manguera. Abrieron orificios en las paredes, introdujeron la celulosa y taparon las entradas. Calculé que se habían rellenado unos 75 m² de fachada en unas seis horas. Son las estimaciones que anoté entonces.
 
-![Máquina roja para insuflado de aislamiento con una manguera conectada.](/images/reforma-integral-mi-casa/DSC_0723.jpg)
+![Máquina roja para insuflado de aislamiento con una manguera conectada.](/images/reforma-integral-mi-casa/DSC_0723.webp)
 
 *La máquina portátil utilizada para introducir la celulosa en las cámaras.*
 
-![Pared bajo una ventana con orificios y la manguera utilizada durante el insuflado.](/images/reforma-integral-mi-casa/DSC_0721.jpg)
+![Pared bajo una ventana con orificios y la manguera utilizada durante el insuflado.](/images/reforma-integral-mi-casa/DSC_0721.webp)
 
 *Entradas abiertas en la pared para rellenar la cámara desde el interior.*
 
@@ -109,7 +109,7 @@ La intervención dejó polvo por la vivienda, pero el problema más importante f
 
 Las ventanas nuevas eran de PVC blanco, con doble acristalamiento, cámara con argón y vidrio bajo emisivo. En el hall, la cocina y el baño elegimos vidrio traslúcido. Su colocación también tenía que coordinarse con los revestimientos y la altura final de los techos.
 
-![Ventana nueva de PVC blanco colocada sobre el hueco de un radiador.](/images/reforma-integral-mi-casa/DSC_0709.jpg)
+![Ventana nueva de PVC blanco colocada sobre el hueco de un radiador.](/images/reforma-integral-mi-casa/DSC_0709.webp)
 
 *Las ventanas nuevas dentro de una vivienda que todavía estaba en obras.*
 
@@ -119,11 +119,11 @@ Conocí la ventilación mecánica con recuperación de calor en una feria de con
 
 La máquina iba sobre el techo del aseo. Los conductos recorrían la casa dentro del espacio que dejarían los falsos techos. Su posición, los pasos entre habitaciones y el acceso para mantenimiento formaban parte de la distribución, aunque después quedaran ocultos.
 
-![Unidad de ventilación instalada bajo el forjado con conductos conectados.](/images/reforma-integral-mi-casa/2019-07-11-DSC_0757.jpg)
+![Unidad de ventilación instalada bajo el forjado con conductos conectados.](/images/reforma-integral-mi-casa/2019-07-11-DSC_0757.webp)
 
 *La máquina sobre el futuro techo del aseo, durante la instalación inicial.*
 
-![Conductos de ventilación aislados recorriendo el techo del pasillo sin cerrar.](/images/reforma-integral-mi-casa/2019-09-05-DSC_0872.jpg)
+![Conductos de ventilación aislados recorriendo el techo del pasillo sin cerrar.](/images/reforma-integral-mi-casa/2019-09-05-DSC_0872.webp)
 
 *El pasillo distribuía parte de la red que después quedaría oculta.*
 
@@ -131,7 +131,7 @@ La instalación entró demasiado pronto. Los conductos y la máquina ya estaban 
 
 El problema más serio apareció al preguntar cómo se cambiaban los filtros. Sus accesos estaban orientados hacia el techo. La respuesta inicial era desmontar la máquina para hacer el mantenimiento. Consultamos al fabricante y reclamamos que se corrigiera la posición. Mi pareja también participó en esas gestiones.
 
-![Parte inferior del recuperador de ventilación y conexiones de conductos en el aseo.](/images/reforma-integral-mi-casa/2019-09-05-DSC_0873.jpg)
+![Parte inferior del recuperador de ventilación y conexiones de conductos en el aseo.](/images/reforma-integral-mi-casa/2019-09-05-DSC_0873.webp)
 
 *La instalación antes de resolver la posición y el acceso para mantenimiento.*
 
@@ -145,13 +145,13 @@ Partíamos de una altura de unos 2,70 metros y planteé bajar los techos hasta u
 
 Había comprado fibra de vidrio de ocho centímetros para colocar sobre las placas. Después añadí a la propuesta un aislante reflectivo celular, con láminas que uní y sellé con cinta de aluminio. Terminé quedándome con este último: montar ambos materiales complicaba la colocación. Dejé la fibra fuera del montaje y opté por vender el material que había comprado.
 
-![Aislante reflectivo sobre los perfiles metálicos del falso techo.](/images/reforma-integral-mi-casa/2019-09-17-DSC_0937.jpg)
+![Aislante reflectivo sobre los perfiles metálicos del falso techo.](/images/reforma-integral-mi-casa/2019-09-17-DSC_0937.webp)
 
 *El material con el que terminé resolviendo el aislamiento de los techos.*
 
 El montaje de las placas y el tratamiento de juntas se hicieron con ayuda profesional. Ver la perfilería, el aislamiento y los tubos antes de cerrar servía para comprobar qué iba a quedar dentro. Una vez colocado el techo, corregir cualquier encuentro exigía volver a abrirlo.
 
-![Falso techo de placas de yeso con juntas y tornillos repasados.](/images/reforma-integral-mi-casa/2019-09-25-DSC_0971.jpg)
+![Falso techo de placas de yeso con juntas y tornillos repasados.](/images/reforma-integral-mi-casa/2019-09-25-DSC_0971.webp)
 
 *Las placas colocadas, antes del acabado de pintura.*
 
@@ -161,13 +161,13 @@ Los remates de las ventanas mostraron otra dificultad de coordinación. En el ba
 
 Con las paredes y los techos abiertos había que situar enchufes, interruptores, puntos de luz, tuberías y conexiones de red. Los planos dejaron de ser solo distribución: los fui usando para marcar lo que debía llegar a cada estancia.
 
-![Plano de la vivienda con anotaciones manuscritas de electricidad e iluminación.](/images/reforma-integral-mi-casa/2019-10-30-205700.jpg)
+![Plano de la vivienda con anotaciones manuscritas de electricidad e iluminación.](/images/reforma-integral-mi-casa/2019-10-30-205700.webp)
 
 *Puntos y recorridos marcados sobre el plano para coordinar la instalación.*
 
 En la red cometí una omisión concreta: no había previsto a tiempo los tubos corrugados que necesitaba. Cuando los añadimos ya no podía llevar todos los cables directamente a sus destinos. Tuvieron que pasar por un registro intermedio y volver hacia las habitaciones, con unos diez metros adicionales de cable por recorrido.
 
-![Plano con recorridos de red señalados en rojo entre varias habitaciones.](/images/reforma-integral-mi-casa/2019-10-30-205634.jpg)
+![Plano con recorridos de red señalados en rojo entre varias habitaciones.](/images/reforma-integral-mi-casa/2019-10-30-205634.webp)
 
 *La red también necesitaba espacio y recorridos antes de cerrar paredes y techos.*
 
@@ -175,7 +175,7 @@ Quería conexiones cableadas para el despacho y el resto de la vivienda. En el s
 
 La fontanería y la calefacción quedaron en manos profesionales. Parte de los recorridos iba por el techo y parte por el suelo. Conservamos los radiadores antiguos: los limpiamos y mi suegra ayudó a pintarlos antes de volver a colocarlos.
 
-![Plano de la vivienda con trazados azules y rojos para las instalaciones.](/images/reforma-integral-mi-casa/2019-10-30-DSC_1058.jpg)
+![Plano de la vivienda con trazados azules y rojos para las instalaciones.](/images/reforma-integral-mi-casa/2019-10-30-DSC_1058.webp)
 
 *Esquema de recorridos de agua y calefacción durante la reforma.*
 
@@ -185,19 +185,19 @@ Para situar las luces utilicé un nivel láser con el electricista. Intenté ali
 
 Encargamos el lucido de las paredes y la colocación de los revestimientos cerámicos. En los baños había pensado en microcemento, pero lo descarté por coste y mantenimiento. Elegimos cerámica, con un suelo hidráulico de dibujo negro y blanco en el aseo y otro acabado gris en el baño.
 
-![Suelo del aseo con baldosas hidráulicas de dibujo geométrico negro y blanco.](/images/reforma-integral-mi-casa/2019-10-04-DSC_0988.jpg)
+![Suelo del aseo con baldosas hidráulicas de dibujo geométrico negro y blanco.](/images/reforma-integral-mi-casa/2019-10-04-DSC_0988.webp)
 
 *El suelo hidráulico del aseo ya colocado, con las paredes todavía sin terminar.*
 
 En la cocina usamos azulejo blanco biselado en los frentes vistos. Para la ducha quería una pieza blanca lisa de formato pequeño. Encontrarla sin bisel llevó más búsqueda de la prevista; mi pareja localizó finalmente un fabricante que la tenía.
 
-![Zona de ducha con azulejos blancos lisos y suelo gris durante la obra.](/images/reforma-integral-mi-casa/2019-10-09-DSC_0996.jpg)
+![Zona de ducha con azulejos blancos lisos y suelo gris durante la obra.](/images/reforma-integral-mi-casa/2019-10-09-DSC_0996.webp)
 
 *La cerámica de la ducha colocada antes de terminar el resto del baño.*
 
 Hice un bastidor de madera para la separación entre ducha y lavabo. Antes de resolver el espacio también colgué una sábana para representar el volumen de la mampara. Algunas comprobaciones eran tan sencillas como poner algo a tamaño real donde después tendría que funcionar.
 
-![Bastidor de madera situado entre la zona de ducha y la del lavabo.](/images/reforma-integral-mi-casa/2019-09-06-DSC_0882.jpg)
+![Bastidor de madera situado entre la zona de ducha y la del lavabo.](/images/reforma-integral-mi-casa/2019-09-06-DSC_0882.webp)
 
 *La separación del baño durante la construcción, antes de revestirla.*
 
@@ -209,7 +209,7 @@ El suelo de madera antiguo podía restaurarse, pero teníamos dos perros y me pr
 
 Decidí mantener los precercos de las puertas antiguas y recortarlos para alojar las nuevas. Ahorraba material, pero cada hueco exigía sus propios ajustes. Había jornadas en las que una puerta me ocupaba medio día, y el montaje no quedó igual de bien en todas.
 
-![Trabajo de ajuste con una sierra circular en un hueco de puerta de la vivienda.](/images/reforma-integral-mi-casa/2019-10-29-DSC_1052.jpg)
+![Trabajo de ajuste con una sierra circular en un hueco de puerta de la vivienda.](/images/reforma-integral-mi-casa/2019-10-29-DSC_1052.webp)
 
 *Adaptar los precercos antiguos añadió cortes y ajustes a cada puerta.*
 
@@ -221,7 +221,7 @@ Para el mobiliario combiné módulos de serie con fabricación propia. Hacer tod
 
 Preparé el despiece y compré madera maciza para los trabajos. La cocina llevaría castaño nacional; los baños, roble. No era solo elegir un acabado: tenía que preparar los tablones, resolver los encuentros y montar piezas grandes con herramientas portátiles dentro del piso.
 
-![Tablones de madera apilados al aire libre sobre apoyos.](/images/reforma-integral-mi-casa/2019-10-11-DSC_1014.jpg)
+![Tablones de madera apilados al aire libre sobre apoyos.](/images/reforma-integral-mi-casa/2019-10-11-DSC_1014.webp)
 
 *Madera para los trabajos de carpintería de la reforma.*
 
@@ -239,7 +239,7 @@ En la trasera de la isla aproveché madera de dos palés, uno de ellos el que ha
 
 Hice las encimeras del baño y del aseo en roble. Una acompañaba a un mueble de lavabo de serie; para la otra compramos una antigua máquina de coser Singer y aprovechamos su base. Mi suegra ayudó a pintarla.
 
-![Máquina de coser antigua Singer con tablero y base metálica.](/images/reforma-integral-mi-casa/2019-09-25-DSC_0975.jpg)
+![Máquina de coser antigua Singer con tablero y base metálica.](/images/reforma-integral-mi-casa/2019-09-25-DSC_0975.webp)
 
 *La pieza que compramos para aprovechar su base en el mueble del aseo.*
 

@@ -22,6 +22,6 @@ La idea era retirarlo con cuidado para aprovechar las piezas que pudieran servir
 
 [Ver el desmontaje del armario](https://www.youtube.com/watch?v=GrnwL7g72H0).
 
-![Desmontaje de un mueble de salón junto a una pared.](/images/desmantelamiento-armario-salon-comedor/desmontaje-armario.jpg)
+![Desmontaje de un mueble de salón junto a una pared.](/images/desmantelamiento-armario-salon-comedor/desmontaje-armario.webp)
 
 *El armario durante el desmontaje.*

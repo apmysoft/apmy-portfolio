@@ -56,7 +56,7 @@ Lijé las caras exteriores y apliqué dos manos de lasur, un acabado protector p
 
 La primera pared entró bien. La segunda no bajaba: había ajustado demasiado las medidas y el remolque tenía un paso de rueda ligeramente combado y una plancha de aluminio irregular. Conseguimos colocarla con cinchas, una maza de goma y sargentos. Después instalé las divisiones interiores y las costillas que sostendrían el techo.
 
-![Estructura de madera sobre el remolque, con las divisiones interiores y las costillas del techo aún descubiertas.](/images/wood-teardrop/DSC_0374.jpg)
+![Estructura de madera sobre el remolque, con las divisiones interiores y las costillas del techo aún descubiertas.](/images/wood-teardrop/DSC_0374.webp)
 
 *Las divisiones interiores armaban el conjunto; las costillas daban apoyo al revestimiento del techo.*
 
@@ -68,7 +68,7 @@ La elección del material no hizo sencillo el montaje. Trabajé solo durante bue
 
 La plancha no cubría toda la superficie prevista. La ajusté desde la parte trasera y completé el frontal con tarima de madera, a modo de defensa. El acabado del techo no quedó perfecto. En las comprobaciones que hice entonces no entró agua.
 
-![Techo blanco de PVC colocado, con perfiles de aluminio atornillados en la unión con las paredes de madera.](/images/wood-teardrop/DSC_0507.jpg)
+![Techo blanco de PVC colocado, con perfiles de aluminio atornillados en la unión con las paredes de madera.](/images/wood-teardrop/DSC_0507.webp)
 
 *El techo después de colocar los remates de aluminio, antes de instalar las puertas.*
 
@@ -76,7 +76,7 @@ La plancha no cubría toda la superficie prevista. La ajusté desde la parte tra
 
 En diciembre de 2018 la caravana tenía instaladas las puertas y el aislamiento, y ya habíamos dormido en ella. Me resultó confortable. Las planchas de corcho eran fáciles de trabajar, aunque ajustarlas a las formas interiores llevó más trabajo. Para darla por concluida todavía me faltaban las cerraduras, los marcos interiores de las puertas y la claraboya.
 
-![Caravana de madera sobre el remolque, con techo de PVC, puerta de acceso abierta y revestimiento de madera en el frontal.](/images/wood-teardrop/DSC_0537.jpg)
+![Caravana de madera sobre el remolque, con techo de PVC, puerta de acceso abierta y revestimiento de madera en el frontal.](/images/wood-teardrop/DSC_0537.webp)
 
 *Una de las últimas fotografías incluidas en el relato de 2018. La actualización final también describe la puerta del maletero y el aislamiento como instalados.*
 

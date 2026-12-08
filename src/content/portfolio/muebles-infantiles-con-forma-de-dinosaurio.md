@@ -26,7 +26,7 @@ Las formas daban identidad al conjunto, pero también concentraban el trabajo de
 
 Los muebles los utilizaron los nietos de mi tía. Ahora los hereda mi hijo.
 
-![Modelo de una silla con silueta de dinosaurio.](/images/muebles-infantiles-con-forma-de-dinosaurio/dino-silla-3D-1024x724.png)
+![Modelo de una silla con silueta de dinosaurio.](/images/muebles-infantiles-con-forma-de-dinosaurio/dino-silla-3D-1024x724.webp)
 
 *El dibujo de la silla antes de fabricar.*
 
@@ -34,6 +34,6 @@ Los muebles los utilizaron los nietos de mi tía. Ahora los hereda mi hijo.
 
 *La silla terminada.*
 
-![Mesa infantil verde con silueta de dinosaurio.](/images/muebles-infantiles-con-forma-de-dinosaurio/dino-mesa-portada.jpg)
+![Mesa infantil verde con silueta de dinosaurio.](/images/muebles-infantiles-con-forma-de-dinosaurio/dino-mesa-portada.webp)
 
 *La mesa del mismo encargo.*

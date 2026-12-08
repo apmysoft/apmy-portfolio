@@ -22,6 +22,6 @@ En aquella prueba trabajaba con el cincel casi paralelo al suelo, entrando desde
 
 [Ver la retirada del terrazo](https://www.youtube.com/watch?v=yyCQ8Bd6bI8).
 
-![Cincel trabajando junto al borde de un suelo de terrazo.](/images/eliminar-suelo-terrazo/quitar-suelo-terrazo.jpg)
+![Cincel trabajando junto al borde de un suelo de terrazo.](/images/eliminar-suelo-terrazo/quitar-suelo-terrazo.webp)
 
 *La retirada del terrazo desde un hueco abierto.*
