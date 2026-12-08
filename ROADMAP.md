@@ -57,6 +57,9 @@ La web nueva está publicada con dominio propio y HTTPS, y el contenido está mi
   58 imágenes pasadas a WebP, de 14,1 a 4,8 MB: fotos a calidad 90 para no perder la veta y capturas sin pérdida de legibilidad. Las URLs antiguas sirven el WebP; los originales siguen guardados.
 - [x] R-26 Decidir dónde alojar los archivos históricos
   Se quedan en Pages, pero publicados una sola vez en sus URLs antiguas: se quitó la copia duplicada y la web publicada bajó de 205 a 111 MB, con las 344 URLs antiguas intactas.
+- [ ] R-33 Servir cada imagen al tamaño en que se muestra
+  Generar varios tamaños de las imágenes de las entradas para que el móvil no descargue fotos de 1.440 px que ve a 637. Es el aviso que queda en Lighthouse en la reforma, YouTube y la silla.
+
 ## Descartadas
 
 - [x] R-5 Continuidad de las URLs antiguas del subdominio de proyectos
