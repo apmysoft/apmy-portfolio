@@ -68,8 +68,8 @@ La web nueva está publicada con dominio propio y HTTPS, y el contenido está mi
   Línea base hecha: 100 en todas las categorías en móvil y escritorio. Corregidos el CSS que bloqueaba el pintado y la prioridad de la imagen principal; falta medir de nuevo tras publicar.
 - [x] R-29 Valorar el paso de las imágenes editoriales a WebP
   58 imágenes pasadas a WebP, de 14,1 a 4,8 MB: fotos a calidad 90 para no perder la veta y capturas sin pérdida de legibilidad. Las URLs antiguas sirven el WebP; los originales siguen guardados.
-- [ ] R-26 Decidir dónde alojar los archivos históricos
-  Unos 300 archivos de compatibilidad siguen en Pages; elegir destino sin romper las URLs históricas.
+- [x] R-26 Decidir dónde alojar los archivos históricos
+  Se quedan en Pages, pero publicados una sola vez en sus URLs antiguas: se quitó la copia duplicada y la web publicada bajó de 205 a 111 MB, con las 344 URLs antiguas intactas.
 <!-- /nexus:indice -->
 
 ## Detalle de lo pendiente
