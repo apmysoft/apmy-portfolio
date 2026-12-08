@@ -2,7 +2,7 @@
 
 Portfolio personal de Antonio Madrazo en https://apmy.es: proyectos y laboratorio de oficina técnica, fabricación en madera, obra y software. Es un sitio Astro estático publicado en GitHub Pages que sustituyó al antiguo WordPress.
 
-La web nueva está publicada con dominio propio y HTTPS, y el contenido está migrado y reescrito. Queda cerrar la continuidad de las URLs antiguas, retirar el alojamiento anterior, mejorar el rendimiento y seguir publicando entradas.
+La web nueva está publicada con dominio propio y HTTPS, y el contenido está migrado y reescrito. La infraestructura (DNS, correo, subdominio antiguo y baja del alojamiento) se gestiona en el proyecto migracion-ionos. Aquí queda la web: rendimiento y nuevas entradas.
 
 <!-- nexus:indice -->
 ## Base y publicación
@@ -45,19 +45,6 @@ La web nueva está publicada con dominio propio y HTTPS, y el contenido está mi
 - [ ] R-31 Publicar la entrada de laboratorio de Obra en datos
   Lectura para oficina técnica de los precios de materiales del INE desde 2020. Programada para el 9 de diciembre de 2026 a las 9:30, después de la ficha de APMYSoft.
 
-## Continuidad y retirada de la web antigua
-
-- [ ] R-5 Continuidad de las URLs antiguas del subdominio de proyectos
-  Cada URL histórica relevante debe tener una decisión y un destino comprobable; falta resolver rutas y parámetros que hoy van todos a la portada.
-- [ ] R-16 Confirmar las dependencias del alojamiento antiguo
-  Revisar qué servicios dependen todavía del alojamiento anterior antes de retirarlo, con un plan de contingencia.
-- [ ] R-18 Seguimiento de producción tras el cambio de dominio
-  Comprobar en la infraestructura final URLs antiguas, medios, metadatos y servicios, y dejar registrado el seguimiento inicial.
-- [ ] R-19 Retirar el alojamiento antiguo
-  Darlo de baja cuando ya no haga falta, conservando el dominio y las copias, y sin dejar servicios dependientes.
-- [ ] R-32 Trasladar el correo antes de retirar el alojamiento
-  Migrar las direcciones de correo, su historial y su envío con margen antes de la renovación del alojamiento.
-
 ## Calidad y rendimiento
 
 - [x] R-30 Ancho útil compartido con la cabecera
@@ -70,6 +57,18 @@ La web nueva está publicada con dominio propio y HTTPS, y el contenido está mi
   58 imágenes pasadas a WebP, de 14,1 a 4,8 MB: fotos a calidad 90 para no perder la veta y capturas sin pérdida de legibilidad. Las URLs antiguas sirven el WebP; los originales siguen guardados.
 - [x] R-26 Decidir dónde alojar los archivos históricos
   Se quedan en Pages, pero publicados una sola vez en sus URLs antiguas: se quitó la copia duplicada y la web publicada bajó de 205 a 111 MB, con las 344 URLs antiguas intactas.
+## Descartadas
+
+- [x] R-5 Continuidad de las URLs antiguas del subdominio de proyectos
+  Pasa al proyecto migracion-ionos, que gestiona DNS y Cloudflare. El 8-12-2026 el subdominio ya lo sirve Cloudflare con HTTPS; falta que la redirección sea permanente y lleve siempre a la portada.
+- [x] R-16 Confirmar las dependencias del alojamiento antiguo
+  Pasa al proyecto migracion-ionos. El 8-12-2026 los DNS y el correo de apmy.es ya están en Cloudflare.
+- [x] R-18 Seguimiento de producción tras el cambio de dominio
+  Pasa al proyecto migracion-ionos, junto con el resto del cambio de infraestructura.
+- [x] R-19 Retirar el alojamiento antiguo
+  Pasa al proyecto migracion-ionos, que lleva la baja del alojamiento y sus dependencias.
+- [x] R-32 Trasladar el correo antes de retirar el alojamiento
+  Pasa al proyecto migracion-ionos. El 8-12-2026 el correo de apmy.es ya recibe por Cloudflare Email Routing.
 <!-- /nexus:indice -->
 
 ## Detalle de lo pendiente
