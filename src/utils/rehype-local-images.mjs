@@ -19,6 +19,8 @@ export default function localImages() {
             node.properties.width = metadata.width;
             node.properties.height = metadata.height;
             node.properties.loading = index === 0 ? 'eager' : 'lazy';
+            // The first image is usually the largest paint of an entry: fetch it first.
+            if (index === 0) node.properties.fetchPriority = 'high';
             node.properties.decoding = 'async';
         }));
         // Dense screenshots remain readable on narrow screens through their original.

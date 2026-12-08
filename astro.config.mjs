@@ -14,5 +14,7 @@ export default defineConfig({
   site: preview ? 'https://apmysoft.github.io' : 'https://apmy.es',
   base,
   trailingSlash: 'always',
+  // Stylesheets are a few KB: inline them so they never block the first paint.
+  build: { inlineStylesheets: 'always' },
   markdown: { rehypePlugins: [[externalLinks, { site: 'https://apmy.es' }], localImages, [basePaths, { base }]] }
 });
