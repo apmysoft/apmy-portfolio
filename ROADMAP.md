@@ -2,10 +2,15 @@
 
 Portfolio personal de Antonio Madrazo en https://apmy.es: proyectos y laboratorio de oficina técnica, fabricación en madera, obra y software. Es un sitio Astro estático publicado en GitHub Pages que sustituyó al antiguo WordPress.
 
-La web nueva está publicada con dominio propio y HTTPS, y el contenido está migrado y reescrito. La infraestructura (DNS, correo, subdominio antiguo y baja del alojamiento) se gestiona en el proyecto migracion-ionos. Aquí queda la web: rendimiento y nuevas entradas.
+La web nueva está publicada con dominio propio y HTTPS, y el contenido está migrado y reescrito. La infraestructura (DNS, correo, subdominio antiguo y baja del alojamiento) se gestiona en el proyecto migracion-ionos. Aquí queda la web: rendimiento y nuevas entradas. Ahora hay una entrada nueva en preparación.
 
 <!-- nexus:indice -->
-## Base y publicación
+## Contenido
+
+- [ ] R-34 Publicar la entrada de laboratorio sobre APMYSoft
+  Borrador que explica por qué los proyectos digitales están en software.apmy.es y cómo se organizan allí. Faltan las decisiones del autor sobre el texto, la imagen y la ruta.
+
+## Completadas
 
 - [x] R-4 Inventario de la web antigua y copia de sus fuentes
   Rastreo de las URLs públicas del WordPress y copia verificable de las fuentes, cerrada con el alcance acordado.
@@ -25,9 +30,6 @@ La web nueva está publicada con dominio propio y HTTPS, y el contenido está mi
   Primera publicación de prueba compatible con Pages y verificada.
 - [x] R-17 Dominio apmy.es con HTTPS
   La web se sirve en apmy.es desde GitHub Pages, con DNS propagado, certificado válido y redirecciones comprobadas.
-
-## Contenido
-
 - [x] R-6 Revisión editorial y créditos de las entradas
   Textos revisados por el autor, autoría de fotografías confirmada y créditos resueltos.
 - [x] R-20 Fotografías del recorrido profesional
@@ -42,11 +44,6 @@ La web nueva está publicada con dominio propio y HTTPS, y el contenido está mi
   Entrada de laboratorio sobre el canal, con fuentes y enlace desde el recorrido.
 - [x] R-25 Caliber Guard: producto, usabilidad y desarrollo con IA
   Proyecto de la app reescrito e integrado.
-- [ ] R-31 Publicar la entrada de laboratorio de Obra en datos
-  Lectura para oficina técnica de los precios de materiales del INE desde 2020. Programada para el 9 de diciembre de 2026 a las 9:30, después de la ficha de APMYSoft.
-
-## Calidad y rendimiento
-
 - [x] R-30 Ancho útil compartido con la cabecera
   Textos, imágenes, índices y créditos usan el mismo ancho que la navegación en todas las páginas interiores.
 - [x] R-27 Quitar de la web publicada los recursos sin uso
@@ -59,6 +56,8 @@ La web nueva está publicada con dominio propio y HTTPS, y el contenido está mi
   Se quedan en Pages, pero publicados una sola vez en sus URLs antiguas: se quitó la copia duplicada y la web publicada bajó de 205 a 111 MB, con las 344 URLs antiguas intactas.
 - [x] R-33 Servir cada imagen al tamaño en que se muestra
   Cada imagen tiene copias de 640, 960 y 1280 px y el navegador elige la que necesita. En móvil, la reforma baja de 485 a 307 KiB y la silla de 486 a 222, y desaparece el aviso de Lighthouse.
+- [x] R-31 Publicar la entrada de laboratorio de Obra en datos
+  Publicada el 9 de diciembre de 2026 como estaba programado, con sus dos gráficos y el enlace a la ficha de APMYSoft. Después se generaron los tamaños de sus imágenes.
 
 ## Descartadas
 
