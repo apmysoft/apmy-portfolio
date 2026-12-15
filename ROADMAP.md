@@ -2,14 +2,9 @@
 
 Portfolio personal de Antonio Madrazo en https://apmy.es: proyectos y laboratorio de oficina técnica, fabricación en madera, obra y software. Es un sitio Astro estático publicado en GitHub Pages que sustituyó al antiguo WordPress.
 
-La web nueva está publicada con dominio propio y HTTPS, y el contenido está migrado y reescrito. La infraestructura (DNS, correo, subdominio antiguo y baja del alojamiento) se gestiona en el proyecto migracion-ionos. Aquí queda la web: rendimiento y nuevas entradas. Ahora hay una entrada nueva en preparación.
+La web nueva está publicada con dominio propio y HTTPS, y el contenido está migrado y reescrito. La infraestructura (DNS, correo, subdominio antiguo y baja del alojamiento) se gestiona en el proyecto migracion-ionos. Aquí queda la web: rendimiento y nuevas entradas.
 
 <!-- nexus:indice -->
-## Contenido
-
-- [ ] R-34 Publicar la entrada de laboratorio sobre APMYSoft
-  Borrador que explica por qué los proyectos digitales están en software.apmy.es y cómo se organizan allí. Faltan las decisiones del autor sobre el texto, la imagen y la ruta.
-
 ## Completadas
 
 - [x] R-4 Inventario de la web antigua y copia de sus fuentes
@@ -58,6 +53,8 @@ La web nueva está publicada con dominio propio y HTTPS, y el contenido está mi
   Cada imagen tiene copias de 640, 960 y 1280 px y el navegador elige la que necesita. En móvil, la reforma baja de 485 a 307 KiB y la silla de 486 a 222, y desaparece el aviso de Lighthouse.
 - [x] R-31 Publicar la entrada de laboratorio de Obra en datos
   Publicada el 9 de diciembre de 2026 como estaba programado, con sus dos gráficos y el enlace a la ficha de APMYSoft. Después se generaron los tamaños de sus imágenes.
+- [x] R-34 Publicar la entrada de laboratorio sobre APMYSoft
+  Publicada el 15 de diciembre de 2026 con la captura del mapa de raíces. Explica por qué los proyectos digitales están en software.apmy.es y enlaza a la historia de esta web.
 
 ## Descartadas
 
