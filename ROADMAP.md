@@ -56,6 +56,11 @@ La web nueva está publicada con dominio propio y HTTPS, y el contenido está mi
 - [x] R-34 Publicar la entrada de laboratorio sobre APMYSoft
   Publicada el 15 de diciembre de 2026 con la captura del mapa de raíces. Explica por qué los proyectos digitales están en software.apmy.es y enlaza a la historia de esta web.
 
+## Infraestructura
+
+- [ ] R-35 Limpiar los registros de IONOS que quedan en proyectos.apmy.es
+  El subdominio solo redirige a apmy.es, pero conserva el correo y el autodiscover de 1and1 y un TXT antiguo. Se gestiona en migracion-ionos, punto 6 de sus pendientes de cierre.
+
 ## Descartadas
 
 - [x] R-5 Continuidad de las URLs antiguas del subdominio de proyectos
